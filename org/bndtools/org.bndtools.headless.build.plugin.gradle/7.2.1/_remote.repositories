@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 10:51:37 MSK 2026
+org.bndtools.headless.build.plugin.gradle-7.2.1-sources.jar>central=
+org.bndtools.headless.build.plugin.gradle-7.2.1.jar>central=
+org.bndtools.headless.build.plugin.gradle-7.2.1.pom>central=

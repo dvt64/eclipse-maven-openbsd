@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 10:51:46 MSK 2026
+org.osgi.test.assertj.log-1.3.0-sources.jar>central=
+org.osgi.test.assertj.log-1.3.0.jar>central=
+org.osgi.test.assertj.log-1.3.0.pom>central=

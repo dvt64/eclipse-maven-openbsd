@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 10:51:47 MSK 2026
+commonmark-0.27.1-sources.jar>central=
+commonmark-0.27.1.jar>central=
+commonmark-0.27.1.pom>central=

@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 10:59:04 MSK 2026
+xz-1.11-sources.jar>central=
+xz-1.11.jar.sha512>central=
+xz-1.11.jar>central=
+xz-1.11.jar>eclipse-cbi=
+xz-1.11.pom>central=

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>org.eclipse.jdt</groupId>
+  <artifactId>ecj</artifactId>
+  <versioning>
+    <lastUpdated>20261212002200</lastUpdated>
+    <snapshot>
+      <timestamp>20261211.233703</timestamp>
+      <buildNumber>12</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <classifier>sources</classifier>
+        <extension>jar</extension>
+        <value>3.47.100-20261211.233703-12</value>
+        <updated>20261211233703</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>jar</extension>
+        <value>3.47.100-20261211.233703-12</value>
+        <updated>20261211233703</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <classifier>javadoc</classifier>
+        <extension>jar</extension>
+        <value>3.47.100-20261211.233703-12</value>
+        <updated>20261211233703</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>3.47.100-20261211.233703-12</value>
+        <updated>20261211233703</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>3.47.100-SNAPSHOT</version>
+</metadata>

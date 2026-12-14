@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 10:51:32 MSK 2026
+org.osgi.service.log.stream-1.0.0-sources.jar>central=
+org.osgi.service.log.stream-1.0.0.jar>central=
+org.osgi.service.log.stream-1.0.0.pom>central=

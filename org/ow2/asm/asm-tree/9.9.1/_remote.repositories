@@ -1,0 +1,7 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 10:51:29 MSK 2026
+asm-tree-9.9.1-sources.jar>central=
+asm-tree-9.9.1.jar>central=
+asm-tree-9.9.1.jar>eclipse-cbi=
+asm-tree-9.9.1.pom>central=
+asm-tree-9.9.1.pom>eclipse-cbi=

@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 11:07:35 MSK 2026
+org.osgi.service.resolver-1.1.1.jar>central=
+org.osgi.service.resolver-1.1.1.jar>eclipse-cbi=
+org.osgi.service.resolver-1.1.1.pom>eclipse-cbi=

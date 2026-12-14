@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.eclipse.ecf.provider.filetransfer.httpclient5.win32.source' version='1.1.200.v20250122-1953'>
+    <properties size='10'>
+      <property name='artifact.size' value='23550'/>
+      <property name='download.size' value='23550'/>
+      <property name='maven-groupId' value='org.eclipse.ecf'/>
+      <property name='maven-artifactId' value='org.eclipse.ecf.provider.filetransfer.httpclient5.win32'/>
+      <property name='maven-version' value='1.1.200-SNAPSHOT'/>
+      <property name='maven-classifier' value='sources'/>
+      <property name='maven-type' value='java-source'/>
+      <property name='download.checksum.sha-512' value='025387886fe41eab006b0649881025bd9db379caeee27fd637948067779c4cd59b893493cb1b6eca693dc482bdb5a38a65ba2adf3565d9056849c518bd438fec'/>
+      <property name='download.checksum.sha-1' value='0ea4bd4d046abcd7cd2c11ec6399836fec1b2976'/>
+      <property name='download.checksum.sha-256' value='4f02a5312e1bf9e3abdcbebcb2e953b283be80ec045e5c9d5403858ef96191f9'/>
+    </properties>
+  </artifact>
+</artifacts>

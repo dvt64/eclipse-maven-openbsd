@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 11:00:32 MSK 2026
+httpcore-4.4.16.jar>eclipse-cbi=
+httpcore-4.4.16.pom>eclipse-cbi=

@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 10:50:17 MSK 2026
+org.eclipse.help.base-4.5.300.jar>eclipse-cbi=
+org.eclipse.help.base-4.5.300.pom>eclipse-cbi=

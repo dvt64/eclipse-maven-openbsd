@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Dec 14 10:58:48 MSK 2026
+bndtools.api-7.1.0.jar>central=
+bndtools.api-7.1.0.jar>eclipse-cbi=
+bndtools.api-7.1.0.pom>eclipse-cbi=
